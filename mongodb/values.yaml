@@ -1,0 +1,3 @@
+deployment:
+  imageVersion: 4.0.0
+  imagehub: mathslogic/mongo
