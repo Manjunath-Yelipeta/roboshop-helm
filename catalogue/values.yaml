@@ -1,0 +1,8 @@
+config:
+  MONGOURL: "mongodb://mongodb:27017/catalogue"
+hpa:
+  cpuUtilization: 50
+deployment:
+  imageHub: mathslogic/catalogue
+  image: 4.0.0
+
